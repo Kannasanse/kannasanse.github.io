@@ -34,7 +34,8 @@
       </div>
 
       <h2>Data stored on your phone</h2>
-      <p>Talli stores what you enter: transactions, categories, budgets, goals, loans, scheduled payments, notes, and the photos or files you attach. It also keeps your settings, a log of what you did in the app, a log of UPI payment attempts, and technical details about crashes. The activity log and crash details are not sent to us. You can choose to copy the crash details and share them.</p>
+      <p>Talli stores what you enter: transactions, categories, budgets, goals, loans, scheduled payments, notes, and the photos or files you attach. It also keeps your settings, a log of what you did in the app, a log of UPI payment attempts, and technical details about crashes. The activity log and crash details are not sent to us. You can choose to copy the crash details and share them, and you can turn the crash log off in Settings, which deletes it.</p>
+      <p>Talli also keeps copies of your records from up to five recent days on your phone, in case the main copy is damaged. A record you delete can stay in these copies until newer ones replace them. If you place the Safe to spend widget on your home screen, the amount can be seen there without opening Talli. You can hide it in Talli’s settings.</p>
       <p>If Android’s own backup is turned on for your phone, Android may include Talli’s data in the backup of your Google account. You can change this in your phone’s settings.</p>
 
       <h2 id="google-user-data">Google user data</h2>
@@ -49,7 +50,7 @@
       <h3>How Talli uses Google user data</h3>
       <ul>
         <li>Your email address is used to show which account is connected and to sync with the right one.</li>
-        <li>The app data folder is used to save a backup of your Talli records and attachments, to restore them, and to keep them the same on each phone where you connect the account. This happens about once a day and whenever you sync.</li>
+        <li>The app data folder is used to save a backup of your Talli records and attachments, to restore them, and to keep them the same on each phone where you connect the account. This happens by itself when you open or leave Talli, soon after you make changes, and about once a day, and also whenever you choose to sync.</li>
       </ul>
       <p>Google user data is used only to provide these backup and sync features. We do not use it for advertising, to build profiles, to judge creditworthiness, or to develop or train AI models.</p>
 
@@ -68,7 +69,7 @@
       <h3>How long Google user data is kept, and how to delete it</h3>
       <ul>
         <li>Your email address is kept on your phone until you disconnect Google Drive in Talli.</li>
-        <li>The backup stays in your Google Drive until you delete it. A record you delete in Talli is removed from the backup at the next sync. Only its internal ID, its type, and the time of deletion are kept, for up to two years, so that it does not come back from another phone.</li>
+        <li>The backup stays in your Google Drive until you delete it. A record you delete in Talli is removed from the backup at the next sync. Only its internal ID (for a subcategory, its name), its type, and the time of deletion are kept, for up to two years, so that it does not come back from another phone.</li>
         <li>To delete the whole backup, open Google Drive on the web, go to <strong>Settings → Manage apps</strong>, find Talli, and choose <strong>Options → Delete hidden app data</strong>.</li>
         <li>To remove Talli’s access to your Google account, go to <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li>
       </ul>
@@ -94,8 +95,7 @@
       <p>Google handles this data under the <a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a> that apply to your key. If you use the free, unpaid API, Google uses what is sent to improve its products and AI models, and people may review it.</p>
 
       <h2 id="sms">Bank messages (SMS)</h2>
-      <p>This is optional, and some versions of Talli do not include it. If you turn it on and allow SMS access, Talli looks through new messages from named senders, such as banks, to find payments. It does this on your phone. The messages are never sent anywhere, and their full text is not saved.</p>
-      <p>When a message describes a payment, Talli creates a transaction with the amount, date, payee, sender, last digits of the account, and reference number. That transaction is then treated like any other record, so it is included in your backup if you use one.</p>
+      <p>Talli does not read your messages. Versions 1.3.0 and 1.4.0 had an optional feature that read bank messages on the phone to add transactions, without sending them anywhere. Version 1.4.1 removes the feature and the notes it kept about messages. Transactions that it added stay in Talli until you delete them.</p>
 
       <h2 id="upi">UPI payments and QR codes</h2>
       <p>When you scan a UPI code and choose to pay, Talli passes the payment details to the UPI app you pick. That app handles the payment under its own privacy policy. Talli never sees your UPI PIN or bank login.</p>
@@ -107,7 +107,6 @@
           <thead><tr><th scope="col">Permission</th><th scope="col">Why Talli uses it</th></tr></thead>
           <tbody>
             <tr><td>Camera</td><td>To scan QR codes and take photos of receipts</td></tr>
-            <tr><td>SMS</td><td>To add transactions from bank messages, only if you turn this on</td></tr>
             <tr><td>Notifications</td><td>To show the reminders you turn on</td></tr>
             <tr><td>Fingerprint or face</td><td>To unlock Talli if App lock is on. Android does the check, and Talli never receives your fingerprint or face data.</td></tr>
             <tr><td>Internet</td><td>For Google Drive backup, AI features, and the ML Kit information described above</td></tr>
