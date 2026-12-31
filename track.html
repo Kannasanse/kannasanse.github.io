@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Track income and expenses with Nanzo</title>
+  <meta name="description" content="How Nanzo records income, expenses, and refunds, and shows where your money goes with a calendar, tags, charts, and comparisons.">
+  <link rel="icon" href="logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="logo.png" alt="">Nanzo</a>
+      <nav aria-label="Pages">
+        <a href="track.html" aria-current="page">Track</a>
+        <a href="plan.html">Plan</a>
+        <a href="wealth.html">Wealth</a>
+        <a href="safety.html">Safety</a>
+        <a href="help.html">Help</a>
+        <a href="privacy.html">Privacy policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="lead">
+      <h1>Track where your money goes</h1>
+      <p>Add what you spend and earn in a few taps. Nanzo sorts it, adds it up, and shows how this month compares with the last one.</p>
+    </section>
+
+    <section class="feature">
+      <div class="about">
+        <h2>Add a transaction</h2>
+        <p>Type the amount and a title, and Nanzo suggests the category from how you filed similar ones before. That happens on your phone.</p>
+        <ul>
+          <li>Record an expense, income, or a refund. A refund is taken off the spending in its category.</li>
+          <li>Attach photos or files, such as a bill or a warranty card.</li>
+          <li>Nanzo asks first if you are about to save the same transaction twice.</li>
+          <li><strong>Scan receipt</strong> fills in the shop, items, and total from a photo. It uses Google Gemini and needs your own API key.</li>
+        </ul>
+      </div>
+      <div class="shots">
+        <figure class="shot">
+          <img src="screens/add.webp" width="600" height="1333" alt="The form for a new transaction, with an amount, a title, and picture tiles for categories">
+        </figure>
+      </div>
+    </section>
+    <section class="feature">
+      <div class="about">
+        <h2>Find any of them again</h2>
+        <p>Slide through the months, or switch to days, weeks, or years. Each day has its own total.</p>
+        <ul>
+          <li>Search every transaction by title, category, note, date, or amount.</li>
+          <li>Filter by category, amount, type, or tag.</li>
+          <li>The calendar shows which days cost the most.</li>
+          <li>Press and hold a transaction to change, copy, or delete several at once.</li>
+        </ul>
+      </div>
+      <div class="shots">
+        <figure class="shot">
+          <img src="screens/transactions.webp" width="600" height="1333" alt="The list of transactions for December, grouped by day" loading="lazy">
+          <figcaption>List</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="screens/calendar.webp" width="600" height="1333" alt="A calendar with the balance of each day in December" loading="lazy">
+          <figcaption>Calendar</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="feature">
+      <div class="about">
+        <h2>Categories that fit your life</h2>
+        <p>Start with the ones that are there, then rename, hide, move, or add your own. Choose from about 400 coloured icons, or use any emoji.</p>
+        <p>If you move a subcategory, its transactions move with it.</p>
+      </div>
+      <div class="shots">
+        <figure class="shot">
+          <img src="screens/categories.webp" width="600" height="1333" alt="The categories screen with food, home, transport, and health, each with its subcategories" loading="lazy">
+        </figure>
+      </div>
+    </section>
+    <section class="feature">
+      <div class="about">
+        <h2>What did that trip cost?</h2>
+        <p>Flights, food, and shopping belong to different categories, but to one trip. Give them the same tag, and Nanzo adds them up across categories.</p>
+        <p>Tags work for a wedding, a renovation, or anything else you want one total for.</p>
+      </div>
+      <div class="shots">
+        <figure class="shot">
+          <img src="screens/tag.webp" width="600" height="1333" alt="The tag Goa trip with a total and the amounts for each category" loading="lazy">
+        </figure>
+      </div>
+    </section>
+    <section class="feature">
+      <div class="about">
+        <h2>See the whole picture</h2>
+        <p>The Summary tab shows your income, spending, and what is left, with a graph of each day and a chart by category. Tap a category to see its subcategories.</p>
+        <ul>
+          <li>Pick all time, the past days, your own dates, or a cycle that starts on your salary day.</li>
+          <li>Compare with the period before, in total and by category.</li>
+        </ul>
+      </div>
+      <div class="shots">
+        <figure class="shot">
+          <img src="screens/summary.webp" width="600" height="1333" alt="The Summary tab with the net total and a graph of daily spending" loading="lazy">
+          <figcaption>Each day</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="screens/chart.webp" width="600" height="1333" alt="A ring chart of spending by category" loading="lazy">
+          <figcaption>Each category</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="feature">
+      <div class="about">
+        <h2>Pay and record in one go</h2>
+        <p><strong>Scan &amp; Pay</strong> reads a shop’s UPI code, opens the UPI app you already use, and prepares the record for you. If the UPI app does not report a clear result, Nanzo asks whether the payment went through.</p>
+        <p>Nanzo never sees your UPI PIN. Some UPI apps may refuse a payment that another app starts. You can always add the payment by hand.</p>
+      </div>
+    </section>
+    <p class="muted note">The names and amounts in the screenshots are made up.</p>
+
+    <p class="next"><a href="plan.html">Next: plan ahead with budgets, goals, and loans</a></p>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Nanzo for Android · <a href="index.html">About Nanzo</a> · <a href="help.html">Help</a> · <a href="privacy.html">Privacy policy</a> · <a href="index.html#contact">Contact</a></p>
+    </div>
+  </footer>
+</body>
+</html>

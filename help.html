@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nanzo help: getting started and common questions</title>
+  <meta name="description" content="Get started with Nanzo, move your records from another app with a CSV file, and find answers to common questions.">
+  <link rel="icon" href="logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="logo.png" alt="">Nanzo</a>
+      <nav aria-label="Pages">
+        <a href="track.html">Track</a>
+        <a href="plan.html">Plan</a>
+        <a href="wealth.html">Wealth</a>
+        <a href="safety.html">Safety</a>
+        <a href="help.html" aria-current="page">Help</a>
+        <a href="privacy.html">Privacy policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="lead">
+      <h1>Getting started</h1>
+      <p>The first steps, how to bring your records from another app, and answers to common questions.</p>
+    </section>
+
+    <ol class="steps">
+      <li><strong>Take the tour.</strong> Nanzo offers it when you first open it. To see it again, go to <span class="path">Settings → Activity &amp; help → App tour</span>.</li>
+      <li><strong>Add your income and first expenses.</strong> Tap <strong>Add transaction</strong> on Home.</li>
+      <li><strong>Set a monthly budget.</strong> Go to <span class="path">Settings → Budgets</span>. Safe to spend then follows it.</li>
+      <li><strong>Add loans and repeating bills.</strong> Nanzo then sets that money aside.</li>
+      <li><strong>Back up.</strong> Turn on Google Drive backup or save a backup file, and <a href="safety.html#backup">keep your password safe</a>.</li>
+    </ol>
+
+    <div class="text">
+      <h2 id="import">Bring records from another app</h2>
+      <p>Export your records from the other app, arrange them like this in a spreadsheet, and save it as <strong>CSV UTF-8</strong>. You can start from this <a href="nanzo-import-sample.csv" download>sample file</a>.</p>
+    </div>
+    <pre class="card" tabindex="0" aria-label="Sample CSV file">Date,Time,Type,Amount,Category,Subcategory,Description,Transaction notes
+2026-12-28,19:45,Expense,1250.50,Food &amp; dining,Groceries,Weekly vegetables,"Paid by UPI, includes fruit"
+2026-12-31,10:00,Income,85000,Work,Salary,December salary,</pre>
+    <div class="scroll">
+      <table>
+        <thead><tr><th scope="col">Column</th><th scope="col">What to put in it</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Date</th><td>2026-12-28 or 28/12/2026, with the day first</td></tr>
+          <tr><th scope="row">Type</th><td>Expense, Income, or Refund</td></tr>
+          <tr><th scope="row">Amount</th><td>A number other than 0. Put it in quotes if it has commas, such as "1,25,000"</td></tr>
+          <tr><th scope="row">Category and Subcategory</th><td>Both are needed. Nanzo adds the ones it does not have yet</td></tr>
+          <tr><th scope="row">Time, Description, Transaction notes</th><td>Optional. The description becomes the title</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="text">
+      <p>Then go to <span class="path">Settings → Import transactions</span> and pick the file. Nanzo shows how many it will add before you confirm.</p>
+      <ul>
+        <li>Save a backup file first. Importing the same file twice adds everything twice.</li>
+        <li>If a row has a mistake, nothing is added, and Nanzo tells you which row to fix.</li>
+        <li>A file can have up to 10,000 transactions.</li>
+      </ul>
+
+      <h2 id="questions">Common questions</h2>
+      <details>
+        <summary>Is Nanzo on Google Play?</summary>
+        <p>Not yet.</p>
+      </details>
+      <details>
+        <summary>Is there an iPhone app?</summary>
+        <p>No. Nanzo is for Android phones.</p>
+      </details>
+      <details>
+        <summary>Does Nanzo work without the internet?</summary>
+        <p>Yes. Only Google Drive backup, the AI features, and fund and share prices need a connection.</p>
+      </details>
+      <details>
+        <summary>Does Nanzo read my bank messages or connect to my bank?</summary>
+        <p>No. You add transactions yourself, scan a receipt, pay with Scan &amp; Pay, or import a file.</p>
+      </details>
+      <details>
+        <summary>Why is “Safe to spend” lower than my balance?</summary>
+        <p>It sets aside the payments that are still due this month. If you have a monthly budget, it also follows the budget and not your balance.</p>
+      </details>
+      <details>
+        <summary>What do the AI features cost?</summary>
+        <p>Nanzo does not charge for them. They use your own Google Gemini API key, so Google’s terms and any charges for that key apply. With the free API, Google may use what is sent to improve its products.</p>
+      </details>
+      <details>
+        <summary>I forgot my backup password. What now?</summary>
+        <p>If Nanzo still works on one of your phones, set a new password there under <span class="path">Settings → Backup encryption</span>. On a new phone, use your recovery code. Without either, the backup cannot be opened.</p>
+      </details>
+      <details>
+        <summary>How do I delete my data?</summary>
+        <p>Uninstalling Nanzo removes the records from your phone. The <a href="privacy.html">privacy policy</a> explains how to delete the backup in Google Drive.</p>
+      </details>
+
+      <h2>Still stuck?</h2>
+      <p>Write to <a href="mailto:kannansenthilkumarprof@gmail.com">kannansenthilkumarprof@gmail.com</a>. Say what you tapped and what happened, and leave out personal amounts.</p>
+    </div>
+
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Nanzo for Android · <a href="index.html">About Nanzo</a> · <a href="help.html">Help</a> · <a href="privacy.html">Privacy policy</a> · <a href="index.html#contact">Contact</a></p>
+    </div>
+  </footer>
+</body>
+</html>

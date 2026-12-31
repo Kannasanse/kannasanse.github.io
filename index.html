@@ -13,46 +13,78 @@
   <header>
     <div class="wrap">
       <a class="brand" href="index.html"><img src="logo.png" alt="">Nanzo</a>
-      <nav>
+      <nav aria-label="Pages">
+        <a href="track.html">Track</a>
+        <a href="plan.html">Plan</a>
+        <a href="wealth.html">Wealth</a>
+        <a href="safety.html">Safety</a>
+        <a href="help.html">Help</a>
         <a href="privacy.html">Privacy policy</a>
-        <a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
 
   <main class="wrap">
     <section class="hero">
-      <h1>Nanzo keeps track of your money on your phone</h1>
-      <p>An Android app for recording income and expenses, planning budgets and goals, and staying ahead of loans and bills. Your records stay on your phone unless you choose to back them up.</p>
+      <div>
+        <h1>Nanzo keeps track of your money on your phone</h1>
+        <p>An Android app for recording income and expenses, planning budgets and goals, and staying ahead of loans and bills. Your records stay on your phone unless you choose to back them up or use the AI features.</p>
+        <p class="buttons"><a class="button" href="track.html">See how it works</a> <a href="help.html">Getting started</a></p>
+      </div>
+      <img src="screens/home.webp" width="600" height="1333" alt="The Home tab of Nanzo with the balance of the month and the amount that is safe to spend">
     </section>
 
     <h2>What you can do with Nanzo</h2>
     <div class="grid">
       <div class="card">
-        <h3>Record income and expenses</h3>
+        <h3><a href="track.html">Record income and expenses</a></h3>
         <p>Use your own categories and subcategories, attach photos or files, and search everything you have recorded.</p>
       </div>
       <div class="card">
-        <h3>See where money goes</h3>
+        <h3><a href="track.html">See where money goes</a></h3>
         <p>Charts by category and day, a calendar view, and a comparison with the period before.</p>
       </div>
       <div class="card">
-        <h3>Set budgets and goals</h3>
+        <h3><a href="plan.html">Set budgets and goals</a></h3>
         <p>Follow each budget, carry over what is left, and see what is safe to spend this month.</p>
       </div>
       <div class="card">
-        <h3>Manage loans and bills</h3>
+        <h3><a href="plan.html">Manage loans and bills</a></h3>
         <p>Estimate EMIs and preclosure savings, and schedule payments that repeat.</p>
       </div>
       <div class="card">
-        <h3>Scan and pay with UPI</h3>
+        <h3><a href="track.html">Scan and pay with UPI</a></h3>
         <p>Scan a UPI QR code and pay in the UPI app you already use. Nanzo never sees your UPI PIN.</p>
       </div>
       <div class="card">
-        <h3>Keep it private</h3>
+        <h3><a href="safety.html">Keep it private</a></h3>
         <p>Lock Nanzo with your fingerprint, face, or screen lock, and hide amounts on screen.</p>
       </div>
     </div>
+
+    <section class="feature">
+      <div class="about">
+        <h2>Look inside</h2>
+        <p>Your spending by category, and everything you own next to what you owe.</p>
+        <ul>
+          <li><a href="track.html">Track where your money goes</a></li>
+          <li><a href="plan.html">Plan budgets, goals, loans, and bills</a></li>
+          <li><a href="wealth.html">See your net worth</a></li>
+          <li><a href="safety.html">Keep your records private and backed up</a></li>
+        </ul>
+        <p class="muted">The names and amounts in the screenshots are made up.</p>
+      </div>
+      <div class="shots">
+        <figure class="shot">
+          <img src="screens/chart.webp" width="600" height="1333" alt="A ring chart of spending by category" loading="lazy">
+          <figcaption>Spending</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="screens/wealth.webp" width="600" height="1333" alt="The Wealth tab with the net worth and a garden of six plants" loading="lazy">
+          <figcaption>Wealth</figcaption>
+        </figure>
+      </div>
+    </section>
 
     <div class="text">
       <h2>Optional features</h2>
@@ -74,7 +106,9 @@
   </main>
 
   <footer>
-    <div class="wrap"><p>Nanzo for Android · <a href="privacy.html">Privacy policy</a></p></div>
+    <div class="wrap">
+      <p>Nanzo for Android · <a href="index.html">About Nanzo</a> · <a href="help.html">Help</a> · <a href="privacy.html">Privacy policy</a> · <a href="index.html#contact">Contact</a></p>
+    </div>
   </footer>
 </body>
 </html>

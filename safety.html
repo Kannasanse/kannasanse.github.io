@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy, app lock, and encrypted backups in Nanzo</title>
+  <meta name="description" content="How Nanzo keeps your records on your phone, locks the app, hides amounts, and encrypts backups with your own password.">
+  <link rel="icon" href="logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="logo.png" alt="">Nanzo</a>
+      <nav aria-label="Pages">
+        <a href="track.html">Track</a>
+        <a href="plan.html">Plan</a>
+        <a href="wealth.html">Wealth</a>
+        <a href="safety.html" aria-current="page">Safety</a>
+        <a href="help.html">Help</a>
+        <a href="privacy.html">Privacy policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="lead">
+      <h1>Your records stay yours</h1>
+      <p>Nanzo has no ads and no account to create. Your records stay on your phone unless you choose to back them up or use the AI features.</p>
+    </section>
+
+    <section class="feature">
+      <div class="about">
+        <h2>Hide it from other eyes</h2>
+        <ul>
+          <li><strong>App lock</strong> asks for your fingerprint, face, or screen lock, and hides Nanzo in the list of recent apps.</li>
+          <li><strong>Mask amounts</strong> shows percentages instead of amounts, so you can open Nanzo on the bus.</li>
+          <li>You can hide the amount on the home screen widget too.</li>
+        </ul>
+      </div>
+      <div class="shots">
+        <figure class="shot">
+          <img src="screens/settings.webp" width="600" height="1333" alt="Privacy, appearance, and backup options in Settings">
+        </figure>
+      </div>
+    </section>
+    <section class="feature" id="backup">
+      <div class="about">
+        <h2>Encrypted backups</h2>
+        <p>Back up to your own Google Drive, or save a file wherever you like. Both are encrypted on your phone with AES-256 before they leave it. Google cannot read them, and neither can we.</p>
+        <p>With Google Drive, your other Android phones get the same records after you enter your backup password there once.</p>
+      </div>
+      <div class="shots">
+        <figure class="shot">
+          <img src="screens/password.webp" width="600" height="1333" alt="The screen to choose a backup password" loading="lazy">
+        </figure>
+      </div>
+    </section>
+    <section class="card summary">
+      <h2>Keep these two things safe</h2>
+      <ul>
+        <li><strong>Your backup password.</strong> You choose it before the first backup.</li>
+        <li><strong>Your recovery code.</strong> Nanzo shows it once you have a password. Write it down, and don’t keep it only on the same phone.</li>
+      </ul>
+      <p>You need one of them on a new phone or after reinstalling Nanzo. If you lose both and no phone with your records is left, <strong>nobody can open the backup</strong>, not even the developer.</p>
+    </section>
+
+    <h2>What happens if…</h2>
+    <div class="grid two">
+      <div class="card">
+        <h3>…you lose your phone?</h3>
+        <p>Install Nanzo on the new one, connect the same Google account, and enter your backup password or recovery code. Then use <strong>Replace encryption key</strong> in Settings.</p>
+      </div>
+      <div class="card">
+        <h3>…you update Nanzo?</h3>
+        <p>Nothing changes. Your records and the key stay on the phone. Uninstalling Nanzo does remove them, so back up first.</p>
+      </div>
+      <div class="card">
+        <h3>…you use two phones?</h3>
+        <p>Both have the same records. If you change a record on both, the latest edit is kept.</p>
+      </div>
+      <div class="card">
+        <h3>…you turn on AI?</h3>
+        <p>Some details go to Google Gemini with your own API key. The <a href="privacy.html">privacy policy</a> lists what each feature sends.</p>
+      </div>
+    </div>
+    <p class="muted note">The names and amounts in the screenshots are made up.</p>
+
+    <p class="next"><a href="help.html">Next: get started and find answers</a></p>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Nanzo for Android · <a href="index.html">About Nanzo</a> · <a href="help.html">Help</a> · <a href="privacy.html">Privacy policy</a> · <a href="index.html#contact">Contact</a></p>
+    </div>
+  </footer>
+</body>
+</html>
