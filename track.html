@@ -34,7 +34,7 @@
         <h2>Add a transaction</h2>
         <p>Type the amount and a title, and Nanzo suggests the category from how you filed similar ones before. That happens on your phone.</p>
         <ul>
-          <li>Record an expense, income, or a refund. A refund is taken off the spending in its category.</li>
+          <li>Record an expense, income, or a refund. A refund is taken off the spending in its category, and the expense shows what it came to in the end.</li>
           <li>Attach photos or files, such as a bill or a warranty card.</li>
           <li>Nanzo asks first if you are about to save the same transaction twice.</li>
           <li><strong>Scan receipt</strong> fills in the shop, items, and total from a photo. It uses Google Gemini and needs your own API key.</li>
@@ -52,7 +52,7 @@
         <p>Slide through the months, or switch to days, weeks, or years. Each day has its own total.</p>
         <ul>
           <li>Search every transaction by title, category, note, date, or amount.</li>
-          <li>Filter by category, amount, type, or tag.</li>
+          <li>Filter by category, subcategory, amount, type, or tag.</li>
           <li>The calendar shows which days cost the most.</li>
           <li>Press and hold a transaction to change, copy, or delete several at once.</li>
         </ul>
@@ -116,6 +116,7 @@
       <div class="about">
         <h2>Pay and record in one go</h2>
         <p><strong>Scan &amp; Pay</strong> reads a shop’s UPI code, opens the UPI app you already use, and prepares the record for you. If the UPI app does not report a clear result, Nanzo asks whether the payment went through.</p>
+        <p>You can also pick Nanzo when a shopping app or a website lets you choose a UPI app. Nanzo passes the payment on to your own UPI app and adds it to your records. Some apps offer only a fixed list of UPI apps, and Nanzo cannot appear there.</p>
         <p>Nanzo never sees your UPI PIN. Some UPI apps may refuse a payment that another app starts. You can always add the payment by hand.</p>
       </div>
     </section>
